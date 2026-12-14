@@ -341,8 +341,40 @@
     </section>
 
 
-    <!-- CART POPUP -->
+
+<!-- SHOPPING CART -->
+<div id="cart-overlay" class="cart-overlay">
+
+    <div class="cart">
+
+        <button class="close-cart" onclick="closeCart()">
+            ×
+        </button>
+
+        <h2>Your Shopping Cart 🛍️</h2>
+
+        <div id="cart-items">
+            <p class="empty-cart">Your cart is empty.</p>
+        </div>
+
+        <div class="cart-total">
+            <strong>Total:</strong>
+            <strong id="cart-total">Rs 0</strong>
+        </div>
+
+        <button
+            class="checkout-button"
+            onclick="openCheckout()">
+            Proceed to Checkout
+        </button>
+
+    </div>
+
+</div>
+
+<!-- CART POPUP -->
 <div id="checkout-overlay" class="checkout-overlay">
+
 
     <div class="checkout-box">
 
